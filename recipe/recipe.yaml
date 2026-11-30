@@ -1,6 +1,6 @@
 context:
-  version: "2.21.7"
-  python_min: "3.12"
+  version: "2.22.1"
+  python_min: "3.13"
 
 package:
   name: ansible-core
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/ansible-core/ansible_core-${{ version }}.tar.gz
-  sha256: 59befcde2782d45f69a47bee3d4451aa4d919be3fc83e97a4c4a334db62c6337
+  sha256: 6e6d1a811f23e811b3279ffc18d856a885647402f60d342276885ba9d5e70475
 
 build:
   number: 0
